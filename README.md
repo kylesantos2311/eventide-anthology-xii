@@ -62,3 +62,4 @@ Adopt one habit from day one: build a project template with the channel strip al
 Eventide and Anthology are trademarks of Eventide Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior and availability may differ between versions and Windows builds.
 
 <!-- m:1dc7478e6c -->
+
